@@ -1,0 +1,13 @@
+.rx-ask{border:1px solid #c0242b;color:#a81e25;background:#fff;padding:10px 14px;font-size:.95em;font-weight:600}
+.rx-notice{background:#a81e25;color:#fff;font-weight:600;padding:9px 0;text-align:center;line-height:1.5}
+.rx-login-msg{color:#a81e25;font-weight:600;min-height:1.5em;margin:0}
+.rx-login-tip{font-size:14px;color:#5b5550;margin:0}
+.blog-body ol{margin:0 0 1.2em;padding-left:1.4em;list-style:decimal}
+.blog-body ol li{margin:.45em 0;line-height:1.75}
+.rx-editing .rx-field{outline:1px dashed #8a8f98;outline-offset:3px;cursor:text}
+.rx-editing .rx-field:hover{outline-color:#a81e25}
+.rx-editing .rx-field[contenteditable]{outline:2px solid #a81e25;background:#fff}
+.rx-editing .site-header{pointer-events:none}
+.rx-editing .quick-menu,.rx-editing .next-read-bar{display:none}
+.rx-editbar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#23262b;color:#fff;font-size:14px;padding:10px 16px;display:flex;gap:6px 16px;flex-wrap:wrap}
+.rx-editbar b{color:#bfe3c6}.rx-editbar b.is-bad{color:#ffb9bc}

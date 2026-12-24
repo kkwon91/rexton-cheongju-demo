@@ -11,3 +11,12 @@
 .rx-editing .quick-menu,.rx-editing .next-read-bar{display:none}
 .rx-editbar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#23262b;color:#fff;font-size:14px;padding:10px 16px;display:flex;gap:6px 16px;flex-wrap:wrap}
 .rx-editbar b{color:#bfe3c6}.rx-editbar b.is-bad{color:#ffb9bc}
+.rx-creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:0;border-top:1px solid var(--line-v3)}
+.rx-creds>div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--line-v3)}
+.rx-creds dt{color:var(--rose-v3);font-size:18px;font-weight:700;line-height:1.75}
+.rx-creds dd{margin:0;color:var(--ink-v3);font-size:18px;line-height:1.75;word-break:keep-all}
+.rx-creds dd b{font-weight:700}
+.st-doctor-photo.rx-cert img{object-fit:cover;object-position:50% 50%}
+@media (max-width:900px){.rx-creds{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.rx-creds>div{grid-template-columns:minmax(0,1fr);gap:4px;padding:20px 0}}
+#credentials .st-lead{word-break:keep-all;text-wrap:balance}
